@@ -18,18 +18,17 @@ This sample demonstrates how to display and edit many-to-many relational data in
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- Visual Studio 2026 or Visual Studio Code
+- .NET SDK 10.0 or later
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio**
 
 1. Clone or download the repository.
-2. Open the solution file located in the `Grid-ManyToManyRelation` project folder. `[VERIFY: exact .sln file name]`
+2. Open the `Grid-ManyToManyRelation.csproj` project file at the repository root.
 3. Restore all NuGet packages.
-4. Set the appropriate startup project within the `Grid-ManyToManyRelation` solution if required.
-5. Build the solution.
+4. Build the project.
 6. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
@@ -39,7 +38,6 @@ This sample demonstrates how to display and edit many-to-many relational data in
 3. Navigate to the project directory.
 
 ```bash
-cd Grid-ManyToManyRelation
 dotnet restore
 dotnet run
 ```
@@ -48,7 +46,7 @@ dotnet run
 
 ## Project Structure
 
-- `Grid-ManyToManyRelation/Pages/` — contains the Blazor DataGrid implementation, column template configuration, edit template configuration, and CRUD interaction logic.
+- `Components/Pages/Home.razor` — contains the Blazor DataGrid implementation, column template configuration, edit template configuration, and CRUD interaction logic.
 
 ## Support and Feedback
 
