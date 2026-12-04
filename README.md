@@ -18,35 +18,37 @@ This sample demonstrates how to display and edit many-to-many relational data in
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- .NET SDK 10.0 or later
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the `Grid-ManyToManyRelation.csproj` project file at the repository root.
-3. Restore all NuGet packages.
-4. Build the project.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`Grid-ManyToManyRelation.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `Grid-ManyToManyRelation.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-- `Components/Pages/Home.razor` — contains the Blazor DataGrid implementation, column template configuration, edit template configuration, and CRUD interaction logic.
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
