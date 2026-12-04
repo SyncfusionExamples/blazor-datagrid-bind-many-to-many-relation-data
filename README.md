@@ -23,13 +23,12 @@ This sample demonstrates how to display and edit many-to-many relational data in
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio**
 
 1. Clone or download the repository.
 2. Open the `Grid-ManyToManyRelation.csproj` project file at the repository root.
 3. Restore all NuGet packages.
-4. Press Ctrl+F5 to run the application.
-5. Build the solution.
+4. Build the project.
 6. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
@@ -39,7 +38,6 @@ This sample demonstrates how to display and edit many-to-many relational data in
 3. Navigate to the project directory.
 
 ```bash
-cd .
 dotnet restore
 dotnet run
 ```
